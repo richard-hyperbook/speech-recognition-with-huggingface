@@ -9,7 +9,7 @@
     "setup": "node src/setup.js"
   },
   "dependencies": {
-    "@huggingface/inference": "^2.7.0",
+    "@huggingface/inference": "^2.8.1",
     "node-appwrite": "^14.1.0"
   },
   "devDependencies": {
