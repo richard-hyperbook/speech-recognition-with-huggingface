@@ -10,7 +10,8 @@
   },
   "dependencies": {
     "@huggingface/inference": "^2.8.1",
-    "node-appwrite": "^14.1.0"
+    "node-appwrite": "^14.1.0",
+    "node-fetch": "^2.7.0"
   },
   "devDependencies": {
     "prettier": "^3.2.5"
